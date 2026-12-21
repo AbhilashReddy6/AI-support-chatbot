@@ -1,0 +1,5 @@
+Fictional Northstar Store policy
+Returns: eligible unused items within 30 days of purchase with receipt.
+Refunds: 5–10 business days after approval.
+Shipping: standard delivery takes 3–5 business days.
+Order status: contact human support with order number; chatbot cannot access orders.
